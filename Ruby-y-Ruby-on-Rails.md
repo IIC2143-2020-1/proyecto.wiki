@@ -8,7 +8,7 @@ Enlaces interesantes:
 
 # Ruby on Rails
 
-[Ruby on Rails](http://rubyonrails.org/), también conocido como RoR o Rails, es un [framework](https://es.wikipedia.org/wiki/Framework) de [aplicaciones web](https://es.wikipedia.org/wiki/Aplicaci%C3%B3n_web) de código abierto escrito en el lenguaje de programación Ruby, siguiendo el paradigma del patrón Modelo Vista Controlador ([MVC](https://es.wikipedia.org/wiki/Modelo%E2%80%93vista%E2%80%93controlador)). Trata de combinar la simplicidad con la posibilidad de desarrollar aplicaciones del mundo real escribiendo menos código que con otros frameworks y con un mínimo de configuración.
+[Ruby on Rails](http://rubyonrails.org/), también conocido como RoR o Rails, es un [framework](https://es.wikipedia.org/wiki/Framework) de [aplicaciones web](https://es.wikipedia.org/wiki/Aplicaci%C3%B3n_web) de código abierto escrito en el lenguaje de programación Ruby, siguiendo el paradigma del patrón Modelo Vista Controlador ([MVC](https://es.wikipedia.org/wiki/Modelo%E2%80%93vista%E2%80%93controlador)). Trata de combinar la simplicidad con la posibilidad de desarrollar aplicaciones del mundo real escribiendo menos código que con otros frameworks y con un mínimo de configuración. Este semestre utilizaremos Rails 5.2.
 
 Enlaces interesantes:
 * [Ruby on Rails Guides](http://guides.rubyonrails.org/)
