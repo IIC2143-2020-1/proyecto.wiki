@@ -2,10 +2,10 @@
 
 En esta wiki podrán encontrar temas importantes para el set-up y el comienzo de su proyecto semestral, específicamente:
 
-* [Ruby on Rails](https://github.com/IIC2143-2020-1/proyecto/wiki/Ruby-on-Rails)
-* [Máquina virtual y otras soluciones](https://github.com/IIC2143-2019-2/proyecto/wiki/M%C3%A1quina-Virtual)
-* [Git y buenas prácticas](https://github.com/IIC2143-2019-2/proyecto/wiki/How-to-Git)
-* [¿Que es Heroku?](https://github.com/IIC2143-2019-2/proyecto/wiki/Heroku)
+* [Ruby + Ruby on Rails](https://github.com/IIC2143-2020-1/proyecto/wiki/Ruby---Ruby-on-Rails)
+* [Máquina virtual](https://github.com/IIC2143-2020-1/proyecto/wiki/M%C3%A1quina-Virtual)
+* [Git y buenas prácticas](https://github.com/IIC2143-2020-1/proyecto/wiki/How-to-Git)
+* [¿Que es Heroku?](https://github.com/IIC2143-2020-1/proyecto/wiki/Heroku)
 
 ## Contexto
 
